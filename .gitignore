@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Database
+*.db
+
+# Logs
+Logs/
+*.log
+
+# Power BI cache
+*.pbix
+
+# Environment
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# Large files
+*.xls
+*.xlsx
+*.pbix
+*.db
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
